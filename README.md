@@ -22,3 +22,4 @@ O protótipo foca em manter o usuário sempre ciente de sua situação financeir
 
 ## Ferramenta Utilizada
 * [Miro](https://miro.com/)
+<img width="1536" height="889" alt="1000261264" src="https://github.com/user-attachments/assets/c948f00d-6984-45eb-8f91-49d62a035bef" />
